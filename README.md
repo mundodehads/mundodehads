@@ -1,7 +1,7 @@
 ## Hi, I'm Henrique 👋
 
 **Senior Software Engineer · Node.js · AWS · AI Engineering**
-📍 Londrina, Brazil (UTC-3) · open to remote roles worldwide
+📍 Londrina, Brazil (UTC-3)
 
 I've spent 9+ years building cloud-native backends with **Node.js** and **TypeScript**, mostly on **AWS** (also GCP, Azure and IBM Cloud), using serverless, microservices, event-driven and workflow-orchestration architectures. I've worked for banking, fintech, credit, healthcare, retail, insurance and entertainment companies in Brazil, North America and Europe, and have been tech lead for teams of up to 9.
 
@@ -35,6 +35,7 @@ These days I work **AI-native**:
 ### 🎮 Side projects
 
 - [**tictactoetwo**](https://github.com/mundodehads/tictactoetwo): a "gobblet"-style tic-tac-toe with a C++/Raylib client and a Node.js multiplayer backend, built from scratch with no engine
+- [**.github.io**](https://github.com/mundodehads/mundodehads.github.io): my personal github page made with Angular 22 and Tailwind CSS 4, prerendered and published from the repository root.
 
 ### 📫 Contact
 
