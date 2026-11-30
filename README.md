@@ -16,7 +16,7 @@ These days I work **AI-native**:
 
 | | |
 |---|---|
-| **AI Engineering** | LLM Agents, Multi-Agent Orchestration, MCP, RAG, Embeddings, pgvector, MLflow, LLM Evaluation & Observability, Prompt & Context Engineering, Spec-Driven Development, Claude Code |
+| **AI Engineering** | LLM Agents, Multi-Agent Orchestration, MCP, RAG, Embeddings, pgvector, Google Flow, LLM Evaluation & Observability, Prompt & Context Engineering, Spec-Driven Development, Claude Code |
 | **Back-end** | Node.js, TypeScript, NestJS, Express, REST, GraphQL, BFF, OpenAPI, Temporal, Jest |
 | **AWS** | Lambda, API Gateway, Step Functions, SQS, SNS, Kinesis, S3, CloudFront, EKS, Fargate, DynamoDB, Aurora, RDS, Cognito, CDK, CloudFormation |
 | **Architecture** | Serverless, Microservices, Event-Driven, Workflow Orchestration, Multi-Cloud, Legacy Modernization |
