@@ -7,7 +7,7 @@ I've spent 9+ years building cloud-native backends with **Node.js** and **TypeSc
 
 These days I work **AI-native**:
 
-- 🤖 Shipped a production **RAG** pipeline (PostgreSQL + **pgvector**, **MLflow**) that scores API documentation for a major credit bureau and gets more accurate with every new doc
+- 🤖 Shipped a production **RAG** pipeline (PostgreSQL + **pgvector**, **Google Flow**) that scores API documentation for a major credit bureau and gets more accurate with every new doc
 - 🧰 Built a **spec-driven development CLI** for my team: it sets up projects, installs agents, skills, **MCP servers** and rules, writes specs, orchestrates agents and generates unit and E2E tests, with Jira and Bitbucket integration
 - 🔌 Create **MCP servers** that connect agents to company tools from configuration alone, and contribute to a company-wide AI developer CLI used by 100+ developers
 - 📐 Standardize how teams use **Claude Code** (CLAUDE.md, agents, skills, default prompts) to keep codebases consistent and AI costs down
